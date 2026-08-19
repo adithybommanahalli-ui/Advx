@@ -1,0 +1,9 @@
+# Generated outputs — not tracked in git
+sample-ad.advx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
