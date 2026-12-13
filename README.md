@@ -290,13 +290,7 @@ cd Advx
 node scripts/pack.js
 ```
 
-The sample packer may require DejaVu fonts at:
-
-```text
-/usr/share/fonts/truetype/dejavu/
-```
-
-on Linux systems.
+The [packer](scripts/pack.js) combines [the sample video](samples/sample-export.mp4) with three font files and writes `sample-ad.advx` in the repository root. It reads `DejaVuSans-Bold.ttf`, `DejaVuSansMono-Bold.ttf` and `DejaVuSerif-Bold.ttf` from `/usr/share/fonts/truetype/dejavu/`. If your fonts live elsewhere, adjust those paths in the script before running it.
 
 ### Export an ADVX package to MP4
 
@@ -457,9 +451,7 @@ Before making substantial format changes, keep compatibility and schema evolutio
 
 ---
 
-## Author
-
-**Aditya Basavaraj Bommanahalli**
+## Project links
 
 GitHub: [@adithybommanahalli-ui](https://github.com/adithybommanahalli-ui)
 
@@ -470,3 +462,7 @@ Repository: [ADVX](https://github.com/adithybommanahalli-ui/Advx)
 ## License
 
 No license is currently declared for this repository. Until a license is added, the source should be treated as **all rights reserved** and should not be assumed to be freely reusable or redistributable.
+
+## Author
+
+Aditya Basavaraj
