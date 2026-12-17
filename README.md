@@ -13,6 +13,12 @@ The format is intentionally simple and deterministic: the package is a ZIP conta
 
 ---
 
+## Illustrated walkthrough
+
+[![Edit a video composition and keep it editable](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/Advx/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/Advx/main/docs/walkthrough.mp4)
+
 ## Why ADVX?
 
 Traditional video files are good at storing rendered media, but they do not preserve the editable structure of a composition.
